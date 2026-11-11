@@ -1,8 +1,14 @@
 [
-    {
-        "shipment_no":"SHP-2025-100001",
-        "supplier_id":"S-001",
-        "original_date":"28/03/2025",
-        "status": "closed"
-    }
+    {"shipment_no": "SHP-2025-00001", "supplier_id": "S-001", "original_date": "2025-03-28", "status": "closed"},
+    {"shipment_no": "SHP-2026-00395", "supplier_id": "S-001", "original_date": "2026-11-05", "status": "closed"},
+    {"shipment_no": "SHP-2026-00402", "supplier_id": "S-003", "original_date": "2026-11-06", "status": "closed"},
+    {"shipment_no": "SHP-2026-00412", "supplier_id": "S-001", "original_date": "2026-11-13", "status": "open"},
+    {"shipment_no": "SHP-2026-00418", "supplier_id": "S-001", "original_date": "2026-11-17", "status": "open"},
+    {"shipment_no": "SHP-2026-00421", "supplier_id": "S-002", "original_date": "2026-11-12", "status": "open"},
+    {"shipment_no": "SHP-2026-00425", "supplier_id": "S-002", "original_date": "2026-11-19", "status": "open"},
+    {"shipment_no": "SHP-2026-00430", "supplier_id": "S-003", "original_date": "2026-11-14", "status": "open"},
+    {"shipment_no": "SHP-2026-00433", "supplier_id": "S-003", "original_date": "2026-11-24", "status": "open"},
+    {"shipment_no": "SHP-2026-00436", "supplier_id": "S-001", "original_date": "2026-11-20", "status": "open"},
+    {"shipment_no": "SHP-2026-00440", "supplier_id": "S-002", "original_date": "2026-11-26", "status": "open"},
+    {"shipment_no": "SHP-2026-00444", "supplier_id": "S-001", "original_date": "2026-12-01", "status": "open"}
 ]
