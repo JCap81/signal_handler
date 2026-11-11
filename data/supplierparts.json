@@ -1,0 +1,18 @@
+[
+    {
+        "supplier_id":"S-001",
+        "part_no":"NC-1001"
+    },
+    {
+        "supplier_id":"S-001",
+        "part_no":"NC-1004"
+    },
+    {
+        "supplier_id":"S-001",
+        "part_no":"NC-1006"
+    },
+    {
+        "supplier_id":"S-002",
+        "part_no":"NC-1006"
+    }
+]

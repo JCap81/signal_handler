@@ -1,0 +1,17 @@
+[
+    {
+        "supplier_id":"S-001",
+        "name":"Meridian Electronics",
+        "email": "melectronics@gmail.com"
+    },
+    {
+        "supplier_id":"S-002",
+        "name":"Ashby Packaging",
+        "email": "ashp@gmail.com"        
+    },
+    {
+        "supplier_id":"S-003",
+        "name": "Halden Metals",
+        "email": "halden_metals@gmail.com"        
+    }
+]

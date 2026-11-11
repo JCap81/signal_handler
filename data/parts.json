@@ -1,0 +1,38 @@
+[
+    {
+        "partNo":"NC-1001",
+        "product": "PCB control board",
+        "class": "A",
+        "onHand": 450
+    },
+    {
+        "partNo":"NC-1002",
+        "product": "Foam insert",
+        "class": "B",
+        "onHand": 150
+    },
+    {
+        "partNo":"NC-1003",
+        "product": "Aluminium enclosure",
+        "class": "A",
+        "onHand": 1200
+    },
+    {
+        "partNo":"NC-1004",
+        "product": "Corrugated carton",
+        "class": "B",
+        "onHand": 700
+    },
+    {
+        "partNo":"NC-1005",
+        "product": "Wiring harness",
+        "class": "B",
+        "onHand": 3000
+    },
+    {
+        "partNo":"NC-1006",
+        "product": "Fastener kit",
+        "class": "B",
+        "onHand": 1800
+    }
+]
