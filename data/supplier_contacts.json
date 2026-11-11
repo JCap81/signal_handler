@@ -1,0 +1,8 @@
+[
+    {"contact_id": "C-001", "supplier_id": "S-001", "name": "Hannah Doyle", "role": "account_manager", "email": "hannah.doyle@melectronics.example.com"},
+    {"contact_id": "C-002", "supplier_id": "S-001", "name": "Ravi Patel",   "role": "logistics",       "email": "ravi.patel@melectronics.example.com"},
+    {"contact_id": "C-003", "supplier_id": "S-002", "name": "Priya Nair",   "role": "account_manager", "email": "priya.nair@ashp.example.com"},
+    {"contact_id": "C-004", "supplier_id": "S-002", "name": "Tom Becker",   "role": "logistics",       "email": "tom.becker@ashp.example.com"},
+    {"contact_id": "C-005", "supplier_id": "S-003", "name": "Lars Eriksen", "role": "account_manager", "email": "lars.eriksen@halden.example.com"},
+    {"contact_id": "C-006", "supplier_id": "S-003", "name": "Maria Costa",  "role": "logistics",       "email": "maria.costa@halden.example.com"}
+]
