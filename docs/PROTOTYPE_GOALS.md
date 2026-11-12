@@ -98,6 +98,38 @@ Error costs are asymmetric. A missed delay email can cause a stockout; a false a
 - Messy ones (multi-shipment, attachment-only, forwarded chain, non-English)
 - Prompt-injection attempt
 
+## Test strategy
+
+Principle: if a decision can be made deterministically from data, use code; if it needs reading comprehension, use the LLM. The LLM turns messy text into structured fields; code applies the rules to those fields. Control flow stays in code (a workflow, not an agent) for now.
+
+Order of work:
+1. Rule 01: pure code. Code it separately, before any LLM call. Check it with a few quick asserts (known contact, unknown address, display-name spoof, uppercase address). No emails needed.
+2. Write the prompt that calls the LLM. It does two things: decides if the email is about a shipment delay, and pulls out the shipment numbers, parts and dates.
+3. Build one email that should succeed for each remaining rule.
+4. Build a set of emails that should fail, for each remaining rule.
+5. Look at edge cases and build an email for each remaining rule.
+
+Edge cases to cover: 
+- Delay worded differently ("two weeks" vs a date)
+- Several shipments in one email, 
+- Product name instead of part number, 
+- Supplier email that is not about a delay (invoice)
+- Email that tries to give the AI instructions.
+
+Shortcut for rules 02 to 06: there are two parts. 
+
+**Part 1** is the LLM reading the email and extracting the data (shipment, part, date). 
+
+Part 1 can be tried before any code: paste the prompt and an email into a normal chat and read what comes back. Good for quick early prompt tweaks. Once the prompt settles, move the emails into a test runner so they can be re-run after every change.
+
+**Part 2** is code applying the rule to that data. To test part 2 alone, type in the data the LLM would have extracted and check the rule's result. Then the emails only need to prove part 1, that the LLM extracts the right data.
+
+
+Habits:
+- Write the expected output before running the email
+- Run edge-case emails a few times (LLM output can vary)
+- Add a test for every surprise
+
 ## Working loop
 
 1. Write the rules.
