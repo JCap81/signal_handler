@@ -1,7 +1,7 @@
 # [mbatrinu - Nov 12, 2026] Local folders
-local/
 architecture/
-kb/
+docs/local/
+docs/knowledgebase/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
