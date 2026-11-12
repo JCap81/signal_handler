@@ -1,3 +1,13 @@
+# Terms
+- open / active shipment: shipments.status == "open"
+- shipment's current date: shipments.current_date (starts equal to original_date;
+  replaced by the new date when a delay is accepted)
+- supplier contact: supplier_contacts.email (exact match, lowercased)
+- valid shipment number: matches SHP-YYYY-NNNNN and exists in shipments
+- valid part reference: part_no or product in parts
+
+# Rules
+
 === Rule 01: Not from a supplier
 If the email sender is not a contact of a supplier, mark it as not related
 to a shipment (outcome: ignore). This supersedes all other rules.
