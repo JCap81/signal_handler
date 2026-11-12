@@ -1,3 +1,8 @@
+# [mbatrinu - Nov 12, 2026] Local folders
+local/
+architecture/
+kb/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
