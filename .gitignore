@@ -1,6 +1,6 @@
 # [mbatrinu - Nov 12, 2026] Local folders
 architecture/
-docs/local/
+everything_else/
 docs/knowledgebase/
 .env.*
 !.env.example
