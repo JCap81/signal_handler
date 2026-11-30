@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 
 from signal_handler.core.parts import get_part, list_parts, search_parts
 
-app = FastAPI()
+app = FastAPI("Signal Handler Parts")
 
 @app.get("/")
 async def root():
