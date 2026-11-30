@@ -1,5 +1,7 @@
 import json
-from config import DATA_DIR 
+
+from config import DATA_DIR
+
 
 # utility function
 def openFile(fileName):

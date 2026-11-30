@@ -1,6 +1,6 @@
+from config import DEFAULT_LIMIT, MAX_LIMIT
 from storage import openFile
-from config import MAX_LIMIT
-from config import DEFAULT_LIMIT
+
 
 # get each part by its number
 def get_part(part_no):
@@ -38,8 +38,7 @@ def list_parts(offset=None, limit=None):
     if limit < 1:
         raise ValueError("limit must be 1 or more")
 
-    if limit > MAX_LIMIT:
-        limit = MAX_LIMIT
+    limit = min(limit, MAX_LIMIT)
 
     parts = openFile("parts.json")
 
