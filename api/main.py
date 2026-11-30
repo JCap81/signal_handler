@@ -1,12 +1,12 @@
 from fastapi import FastAPI, HTTPException
 
-from core.parts import get_part, list_parts, search_parts
+from signal_handler.core.parts import get_part, list_parts, search_parts
 
 app = FastAPI()
 
 @app.get("/")
 async def root():
-    return {"message": "Hello World"}
+    return {"message": "This is my signal handler application."}
 
 @app.get("/parts")
 def read_parts(q: str | None = None, offset: int | None = None, limit: int | None = None):
