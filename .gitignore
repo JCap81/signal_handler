@@ -1,7 +1,11 @@
 # [mbatrinu - Nov 12, 2026] Local folders
 #api/
-mcp_server/
-#architecture/
+architecture/
+#core/
+#data/
+#docs/
+evals/
+#mcp_server/
 everything_else/
 docs/knowledgebase/
 .env.*
