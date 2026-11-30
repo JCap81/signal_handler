@@ -1,8 +1,8 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-from signal_handler.core import parts
+from signal_handler.core.parts import parts
 
-mcp = FastMCP("Signal Handler Parts")
+mcp = MCPServer("Signal Handler Parts")
 
 
 @mcp.tool()
