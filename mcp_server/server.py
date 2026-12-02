@@ -43,6 +43,16 @@ def search_parts(product: str) -> dict:
     items = [part] if part is not None else []
     return {"items": items, "has_more": False, "next_offset": None}
 
+@mcp.prompt()
+def investigate_part(part_no: str) -> str:
+    """Generate a standard investigation report for a specific part."""
+    return f"""
+    Please investigate part number {part_no}.
+    1. Use the get_part tool to find its current stock level.
+    2. If the stock is below 1000, flag it as a CRITICAL shortage.
+    3. If the stock is above 5000, note that we have a surplus.
+    Please summarize your findings in a short, professional paragraph.
+    """
 
 if __name__ == "__main__":
     mcp.run()
