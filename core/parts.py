@@ -68,6 +68,10 @@ def search_parts(product):
 
     return None
 
+def count_total_parts():
+    parts = openFile("parts.json")
+
+    return len(parts)
 
 if __name__ == "__main__":
     print(get_part("NC-1008"))  # true, Connector housing
@@ -75,3 +79,4 @@ if __name__ == "__main__":
     print(search_parts("Relay board, large"))   # true, NC-1023
     print(search_parts("lulu lemon"))   # false
     print(list_parts(3,2))  # true, NC-1004 - NC-1005
+    print(count_total_parts()) # should list 415 in total
