@@ -1,5 +1,5 @@
-from signal_handler.core.config import DEFAULT_LIMIT, MAX_LIMIT
-from signal_handler.core.storage import openFile
+from .config import DEFAULT_LIMIT, MAX_LIMIT
+from .storage import openFile
 
 
 # get each part by its number
