@@ -43,6 +43,16 @@ def search_parts(product: str) -> dict:
     items = [part] if part is not None else []
     return {"items": items, "has_more": False, "next_offset": None}
 
+@mcp.tool()
+def total_number_of_parts() -> dict:
+    """ Get the total number of available parts in the inventory.
+
+    It will return a single integer telling how many parts are available
+    inside the database.
+    """
+    number = parts.count_total_parts()
+    return {"total_number": number}
+
 @mcp.prompt()
 def investigate_part(part_no: str) -> str:
     """Generate a standard investigation report for a specific part."""
