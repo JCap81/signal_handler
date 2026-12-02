@@ -1,6 +1,6 @@
 import json
 
-from signal_handler.core.config import DATA_DIR
+from .config import DATA_DIR
 
 
 # utility function
