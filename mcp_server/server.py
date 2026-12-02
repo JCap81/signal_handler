@@ -1,9 +1,8 @@
 from mcp.server.mcpserver import MCPServer
 
-from signal_handler.core.parts import parts
+from core import parts
 
 mcp = MCPServer("Signal Handler Parts")
-
 
 @mcp.tool()
 def get_part(part_no: str) -> dict:
