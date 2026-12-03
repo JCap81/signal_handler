@@ -1,4 +1,6 @@
 # Rule 01: is the sender a supplier contact?
+# Uses a file to mock an email.
+# Next iteration should add input at line level.
 
 import json
 from email.utils import parseaddr
