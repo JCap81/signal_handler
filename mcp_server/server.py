@@ -65,4 +65,9 @@ def investigate_part(part_no: str) -> str:
     """
 
 if __name__ == "__main__":
-    mcp.run()
+    #if you want to test locally with Claude agent connected to it.
+    #mcp dev .\mcp_server\server.py    
+    #mcp.run()
+    
+    # python.exe .\mcp_server\http_server.py
+    mcp.run(transport="streamable-http", port=8000)
