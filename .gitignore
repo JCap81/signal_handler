@@ -5,7 +5,7 @@ architecture/
 #core/
 #data/
 #docs/
-evals/
+#evals/
 #mcp_server/
 everything_else/
 #docs/knowledgebase/
