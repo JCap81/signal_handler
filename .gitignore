@@ -8,7 +8,7 @@ architecture/
 evals/
 #mcp_server/
 everything_else/
-docs/knowledgebase/
+#docs/knowledgebase/
 .env.*
 !.env.example
 
